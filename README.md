@@ -1,4 +1,4 @@
-# StudyAI Frontend — Person 2 (AI Features UI)
+# StudyAI Frontend 
 
 A polished, production-ready React frontend for all AI-powered study screens.
 
